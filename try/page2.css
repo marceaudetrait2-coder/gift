@@ -1,0 +1,14 @@
+body{
+    background: linear-gradient(to bottom, rgb(185, 143, 185), rgb(229, 207, 229));
+    color: rgb(86, 86, 86);
+    font-family: Arial, sans-serif;
+    background-attachment: fixed
+    }
+
+h3{
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-color: black;
+    font-style: italic;
+    color: black;
+}
